@@ -1,0 +1,4 @@
+interface:
+  display_name: "Founder Montage"
+  short_description: "Cut archival footage into beat-driven launch films"
+  default_prompt: "Use $founder-montage to turn my product footage into a fast archival launch montage."
